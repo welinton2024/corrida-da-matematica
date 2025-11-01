@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CORRIDA DA MATEMÁTICA</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">× ÷</div>
+      <h1>CORRIDA DA MATEMÁTICA</h1>
+    </header>
+
+    <div class="controls">
+      <button id="btnSortear">🎲 Sortear Operação</button>
+      <button id="btnReset" class="secondary">🔁 Resetar</button>
+      <button id="btnResultados" class="ghost">📊 Resultados</button>
+    </div>
+
+    <!-- NOVA ÁREA DE DESTAQUE -->
+    <div id="operacaoDestaque" class="destaque">
+      <p>Aguardando sorteio...</p>
+    </div>
+
+    <div id="historico">
+      <h2>Operações sorteadas</h2>
+      <div id="listaOps" class="lista-inline"></div>
+    </div>
+
+    <footer>
+      <p>Feito para sala de aula — Divirta-se! ✦</p>
+    </footer>
+  </div>
+
+  <img class="decorative" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Math_symbols_collection.svg/512px-Math_symbols_collection.svg.png" alt="símbolos matemáticos">
+
+  <audio id="somSorteio" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_d25e5f65b2.mp3?filename=game-wheel-102845.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

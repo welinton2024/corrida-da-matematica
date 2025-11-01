@@ -1,0 +1,184 @@
+:root {
+  --primary: #2b8cff;
+  --accent: #ff6b6b;
+  --division: #ff9f43;
+  --bg-light: #f0f8ff;
+  --card: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Rubik", Arial, sans-serif;
+  background: linear-gradient(180deg, #f6fbff, #e7f3ff);
+  margin: 0;
+  padding: 30px;
+  text-align: center;
+  color: #073b4c;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  background: var(--card);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(20, 40, 80, 0.12);
+  padding: 25px;
+  position: relative;
+  overflow: hidden;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  background: linear-gradient(135deg, var(--primary), #7be0ff);
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+  border-radius: 15px;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-family: "Fredoka One", cursive;
+  font-size: 40px;
+  background: linear-gradient(90deg, var(--accent), var(--primary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0;
+}
+
+.controls {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 12px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  background: var(--primary);
+  transition: 0.2s;
+}
+
+button.secondary {
+  background: var(--accent);
+}
+
+button.ghost {
+  background: transparent;
+  border: 2px dashed var(--primary);
+  color: var(--primary);
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* HISTÓRICO */
+#historico {
+  background: #f9fcff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 10px;
+  text-align: left;
+  min-height: 120px;
+}
+
+/* operações lado a lado */
+.lista-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.operacao {
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 18px;
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  animation: aparecer 0.4s ease;
+  transform: scale(0.9);
+  animation-fill-mode: forwards;
+}
+
+.operacao.multiplicacao {
+  background: var(--primary);
+}
+
+.operacao.divisao {
+  background: var(--division);
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: scale(0.5) rotate(-10deg); }
+  to { opacity: 1; transform: scale(1) rotate(0); }
+}
+
+footer {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #345;
+}
+
+.decorative {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  opacity: 0.1;
+  width: 150px;
+  pointer-events: none;
+}
+/* DESTAQUE PRINCIPAL */
+.destaque {
+  margin: 15px auto;
+  width: 80%;
+  min-height: 80px;
+  background: #eaf5ff;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #222;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  font-family: "Fredoka One", cursive;
+}
+
+.destaque.multiplicacao {
+  background: linear-gradient(90deg, #2b8cff, #7be0ff);
+  color: white;
+}
+
+.destaque.divisao {
+  background: linear-gradient(90deg, #ff9f43, #ffcf6b);
+  color: white;
+}
+
+.destaque p {
+  margin: 0;
+  animation: aparecer 0.5s ease;
+}
